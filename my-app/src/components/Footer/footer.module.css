@@ -1,0 +1,29 @@
+.footer {
+    align-items: center;
+    padding: var(--space-xl) 0;
+    border-top: 2px solid var(--color-lavender);
+}
+.footerColumn {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.violetText {
+    color: var(--color-violet);
+    font-style: italic;
+    font-family:"DM Serif Display", serif;
+    display: block;
+}
+
+.phone, .mail, .linkedin {
+    margin-right: 10px;
+    width: 20px;
+    height: 20px;
+}
+.footerLinks a {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    margin-bottom: var(--space-sm)
+}

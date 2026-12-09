@@ -1,0 +1,19 @@
+.siteHeader {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    position: relative;
+    align-items: center;
+
+
+    .siteHeaderLogo img{
+        width: 80px;
+        height: 80px;
+    }
+}
+
+@media (min-width: 990px) {
+    .siteHeader {
+        margin: 0 auto;
+    }
+}

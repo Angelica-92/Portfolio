@@ -1,0 +1,52 @@
+ /* Buttons */
+.blackButton {
+  background-color: var(--color-charcoal);
+    color: var(--color-ivory);
+    padding: 10px 20px;
+    display: inline-flex;
+    text-decoration: none;
+    letter-spacing: 1px;
+    border-radius: var(--radius-lg);
+    margin-top: var(--space-sm);
+    align-items: center;
+    margin-bottom: var(--space-lg);
+  &:hover {
+    cursor: pointer;
+    color: var(--color-ivory);
+  }
+}
+ 
+ 
+ /* Filterbuttons used in skills and selected work */
+ .filterContainer {
+    padding: 5px;
+    border: 2px solid var(--color-lavender);
+    border-radius: 30px;
+    margin-bottom: var(--space-sm);
+ }
+ .filterButton {
+    border: none;
+    background: transparent;
+    font-size: 1em;
+    letter-spacing: 1px;
+    padding: 10px;
+    border-radius: 30px;
+    cursor: pointer;
+
+    &.active {
+        background-color: var(--color-charcoal);
+        color: var(--color-ivory);
+    }
+
+}
+@media (min-width: 768px) {
+    .filterButton {
+        padding: 10px 20px;
+    }
+
+    .blackButton {
+        .heroButton {
+            margin-bottom: 0;
+        }
+  }
+}

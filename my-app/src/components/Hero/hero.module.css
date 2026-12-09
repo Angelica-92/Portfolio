@@ -1,0 +1,62 @@
+.hero {
+    padding: 20px 0 var(--space-md);
+    h1 {
+        margin-top: 0.37em;
+    }
+    .heroProfession {
+        color:  var(--color-violet);
+        letter-spacing: 3px;
+    }
+    .heroSpan {
+        color:  var(--color-violet);
+        font-style: italic;
+        font-family: "DM Serif Display", serif;
+    }
+    .heroText, .heroImage {
+        width: 100%
+    }
+    .heroImage {
+        img {
+            display: block;
+            width: 100%;
+            height: auto;
+        }
+    }
+    .heart {
+        display: inline-block;
+        height: 15px;
+        width: 15px;
+    }
+    .heroButton {
+        gap: var(--space-xs);
+        margin-bottom: var(--space-lg);
+        &::after {
+            content: "";
+            display: inline-block;
+            width: 16px;
+            height: 16px;
+            flex-shrink: 0;
+            background: url("../../assets/icons/arrow-right-solid-ivory.svg") center / contain no-repeat;
+            transition: transform 0.25s ease;
+        }
+    }
+}
+
+@media (min-width: 990px) {
+    .hero {
+        align-items: center;
+        padding: 20px 0 var(--space-2xl);
+    }
+}
+
+@media (hover: hover) {
+  .heroButton:hover::after {
+    transform: translateX(4px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .heroButton::after {
+    transition: none;
+  }
+}

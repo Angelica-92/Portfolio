@@ -1,0 +1,42 @@
+.about {
+    align-items: center;
+    .aboutImageWrapper {
+        padding: 15px 15px 10px;
+        background-color: var(--color-mist);
+        border-radius: 30px;
+        
+        img {
+            width: 100%;
+            border-radius: 30px;
+        }
+
+    }
+    .aboutTextWrapper{
+        .violetText {
+            color: var(--color-violet);
+            font-style: italic;
+            font-family: "DM Serif Display", serif;
+        }
+    }  
+  .aboutButton{
+    gap: var(--space-xs);
+        &::after {
+            content: "";
+            display: inline-block;
+            width: 20px;
+            height: 20px;
+            flex-shrink: 0;
+            background: url("../../assets/icons/download-ivory.svg") center / contain no-repeat;
+            transition: transform 0.25s ease;
+        }
+    } 
+}
+
+@media (max-width: 767px){
+    .aboutImageWrapper {
+        order: 2;
+    }
+    .aboutTextWrapper {
+        order: 1;
+    }
+}
