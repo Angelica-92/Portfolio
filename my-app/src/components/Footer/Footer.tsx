@@ -17,7 +17,6 @@ function Footer() {
                 <a href="tel:+467392735"> <img className={styles.phone} src={phoneIcon} alt="" /> Call me +4673-927 35 23</a>
                 <a href="mailto:angelica_92-@hotmail.com"> <img className={styles.mail} src={mailIcon} alt="" /> Mail me on Angelica_92-@hotmail.com</a>
                 <a href="https://se.linkedin.com/in/angelica-shirazi"> <img className={styles.linkedin} src={linkedinIcon} alt="" /> Connect on LinkedIn</a>
-                <a href="https://www.flaticon.com/free-animated-icons/screen" title="screen animated icons">Screen animated icons created by Magnific - Flaticon</a>
             </div>
         </footer>
     );

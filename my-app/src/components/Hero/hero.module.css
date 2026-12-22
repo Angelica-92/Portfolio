@@ -12,15 +12,53 @@
         font-style: italic;
         font-family: "DM Serif Display", serif;
     }
-    .heroText, .heroImage {
+    .heroConsole {
+        box-shadow: 0 6px 20px rgba(37, 35, 43, 0.08);
+    }
+    .heroText, .heroConsole{
         width: 100%
     }
-    .heroImage {
-        img {
-            display: block;
-            width: 100%;
-            height: auto;
+    .console {
+        background-color: var(--color-charcoal);
+        border-radius: 30px;
+    }
+    .circleContainer {
+        display: flex;
+        flex-direction: row;
+        padding: 25px 25px 15px;
+        border-bottom: 1px solid var(--color-ivory);
+        align-items: center;
+    }
+    .circle {
+        width: 10px;
+        height: 10px; 
+        border-radius: 100%;
+        margin-right: 10px;
+    }
+    .circleLavender {
+        background-color: var(--color-lavender);
+    }
+    .circleIvory {
+        background-color: var(--color-ivory);
+    }
+    .fileText {color: var(--color-ivory); font-size: 14px;}
+    .code {
+        padding: 25px;
+
+        div {
+            padding: 0px 20px;
         }
+        p {
+                margin: 0.8em 0;
+        }
+    }
+    .codeIvory {color: var(--color-ivory);}
+    .codeLavender {color: var(--color-lavender)}
+    .codeSage {color: var(--color-sage)}
+    .codeViolet {
+        color: var(--color-violet);  
+        font-style: italic;
+        font-family: "DM Serif Display", serif; 
     }
     .heart {
         display: inline-block;
@@ -45,7 +83,14 @@
 @media (min-width: 990px) {
     .hero {
         align-items: center;
-        padding: 20px 0 var(--space-2xl);
+        padding: 20px 0 var(--space-xl);
+    }
+
+    .code {
+        padding: 32px;
+        span {
+            font-size: 20px;
+        }
     }
 }
 
